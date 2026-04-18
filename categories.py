@@ -114,6 +114,23 @@ CATEGORY_RULES: list[tuple[str, list[str]]] = [
             "library",
         ],
     ),
+
+    (
+        "entertainment",
+       [
+        "cinema", 
+        "movie", 
+        "concert", 
+        "game", 
+        "netflix", 
+        "spotify",
+        "youtube", 
+        "ticket", 
+        "event", 
+        "theatre"
+        ],
+    )
+   
 ]
 
 
